@@ -1,0 +1,30 @@
+{
+	"geode": "4.9.0",
+	"gd": {
+		"win": "1.920",
+		"android": "1.920"
+	},
+	"id": "mat.circle-tool",
+	"name": "Circle Tool",
+	"version": "v1.0.1",
+	"developer": "mat",
+	"description": "An editor tool to duplicate and rotate objects. Port by Pololak.",
+	"tags": [
+		"offline",
+		"editor",
+		"utility"
+	],
+	"resources": {
+		"sprites": [
+			"res/screenshot.png"
+		],
+		"spritesheets": {
+			"CircleToolButton": [
+				"res/button.png"
+			]
+		}
+	},
+	"links": {
+		"source": "https://github.com/matcool/geode-mods"
+	}
+}
